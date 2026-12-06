@@ -1,0 +1,15 @@
+id = "ultimine"
+name = "FTB Ultimine"
+version = "0.1.1"
+description = "Chain mining with configurable limit, radius, shape (vein/sphere/column) and ore-tag matching, configured in serverconfig/ultimine-server.toml. Each block breaks through the player so drops, wear and statistics stay the game's. A port of FTB Team's Ultimine to the Horizon mod API."
+authors = ["FTB Ultimine port for Horizon"]
+license = "LGPL-3.0-only"
+credits = "Original FTB Ultimine by FTB Team; ported to Horizon."
+homepage = "https://github.com/FTBTeam/FTB-Ultimine"
+api = "0.2"
+side = "server"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "343e410ca933fe34aafce0ed700dda472834f13b4f96ecd60834ddaf98fd61ea82ec90ca9c14c3660ba64ff5d86842d0174674597abd4f961d0324fd7aa4d930"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
